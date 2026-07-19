@@ -1,21 +1,14 @@
 # M01: Desktop shell
 
-**Epic:** [#36](https://github.com/qwts/photos/issues/36) · **Lane:** Foundation (gates all)
+> **This page has moved to the repository.**
+>
+> **→ [`docs/stories/User-Story-M01-Desktop-shell.md`](https://github.com/qwts/photos/blob/main/docs/stories/User-Story-M01-Desktop-shell.md)**
 
-The foundation epic (#1) gave qwts/photos its full CI/tooling stack. This epic turns the repo into a desktop app: **Overlook**, a privacy-first photos app specified by the design handoff at `design_handoff_overlook_desktop_app/` (see `HANDOFF_TO_CLAUDE_CODE.md` + `README.md` — the spec). Stack decision (with the owner): **Electron + React 18 + Vite** — single TypeScript toolchain, first-class native modules (better-sqlite3, sharp), Playwright-Electron E2E. Ratified as ADR-0003 in the first sub-issue.
+The GitHub wiki is retired. Documentation now lives in the `photos` repository
+under `docs/`, where it is versioned with the code it describes, reviewed in the
+same pull request, and findable by GitHub code search.
 
-## Issues
+This stub exists only so links from older issues, pull requests, and comments
+keep resolving. **Do not edit or add content here** — edit the file above.
 
-| # | Title | Blocked by |
-| --- | --- | --- |
-| [#47](https://github.com/qwts/photos/issues/47) | ADR-0003: desktop stack — Electron + React 18 + Vite | — |
-| [#48](https://github.com/qwts/photos/issues/48) | Electron scaffold: main/preload/renderer processes with Vite | #47 |
-| [#49](https://github.com/qwts/photos/issues/49) | Typed IPC contract layer (contextBridge, schema-validated channels) | #48 |
-| [#50](https://github.com/qwts/photos/issues/50) | Frameless window: mac hiddenInset / win custom window controls | #48 |
-| [#51](https://github.com/qwts/photos/issues/51) | Gate integration: full lint/test/coverage suite over the Electron layout | #48 |
-| [#52](https://github.com/qwts/photos/issues/52) | Playwright-Electron E2E smoke (retire the http-server fixture lane) | #48 |
-| [#53](https://github.com/qwts/photos/issues/53) | electron-builder: unsigned dev packaging for mac and win | #48 |
-
-## Definition of done
-
-See the epic issue [#36](https://github.com/qwts/photos/issues/36) — the epic body is canonical; this page is the planning index entry.
+See [ENG-0003](https://github.com/qwts/playbook-software-engineering/blob/master/docs/decisions/ENG-0003-repo-is-documentation-source-of-truth.md) for the reasoning.

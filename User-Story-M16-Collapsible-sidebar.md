@@ -1,6 +1,14 @@
 # User Story — M16 Collapsible sidebar
 
-Epic [#238](https://github.com/qwts/photos/issues/238): 56px icon rail with
-persisted state (`overlook.sidebarCollapsed`), right-side fixed-position
-tooltips, headings→dividers, backup card→shield button. Coverage: ledger
-`m16-sidebar-collapse-rail` (Sidebar interaction stories).
+> **This page has moved to the repository.**
+>
+> **→ [`docs/stories/User-Story-M16-Collapsible-sidebar.md`](https://github.com/qwts/photos/blob/main/docs/stories/User-Story-M16-Collapsible-sidebar.md)**
+
+The GitHub wiki is retired. Documentation now lives in the `photos` repository
+under `docs/`, where it is versioned with the code it describes, reviewed in the
+same pull request, and findable by GitHub code search.
+
+This stub exists only so links from older issues, pull requests, and comments
+keep resolving. **Do not edit or add content here** — edit the file above.
+
+See [ENG-0003](https://github.com/qwts/playbook-software-engineering/blob/master/docs/decisions/ENG-0003-repo-is-documentation-source-of-truth.md) for the reasoning.

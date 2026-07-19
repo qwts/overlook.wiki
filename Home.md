@@ -1,36 +1,14 @@
 # photos Wiki
 
-This wiki holds photos' canonical process, planning, and SOP documentation.
-Repository markdown docs are pointer stubs unless they are compact agent
-instructions or entrypoints (`AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`, root
-`README.md`).
+> **This page has moved to the repository.**
+>
+> **→ [`docs/README.md`](https://github.com/qwts/photos/blob/main/docs/README.md)**
 
-## Start Here
+The GitHub wiki is retired. Documentation now lives in the `photos` repository
+under `docs/`, where it is versioned with the code it describes, reviewed in the
+same pull request, and findable by GitHub code search.
 
-- [Contributing](Contributing) — contributor + agent workflow guide (canonical)
-- [Repo Documentation Pointer Map](Repo-Documentation-Pointer-Map) — which doc lives where
+This stub exists only so links from older issues, pull requests, and comments
+keep resolving. **Do not edit or add content here** — edit the file above.
 
-## Canonical Documentation Groups
-
-- [Testing Strategy](Testing-Strategy) — test lanes, coverage floors, when each lane must grow
-- [Architecture Decision Records](Architecture-Decision-Records) — ADR index + template
-- [Deterministic Reviewed Sync acceptance](Acceptance-Test-Deterministic-Reviewed-Sync) — replay, conflict, tombstone, and restart evidence
-- [Security Review M11](Security-Review-M11) — crypto/IPC/plaintext audit (#129) + accepted deviations
-- [M20 Privacy Lock, Touch ID & Protected Albums](User-Story-M20-Privacy-lock-protected-albums) — app-lock, biometric, recovery, and protected-domain contract
-- [Protected Albums acceptance](Acceptance-Test-Protected-Albums) — #325–#329 custody, migration, leakage, lifecycle, and UI evidence
-- [User Stories](User-Stories) — milestone / user-story planning home
-- [Cloud Provider Contract Matrix](Provider-Contract-Matrix) — adapter backup/restore readiness and live evidence
-- [Manual Test — M18 Cloud Disaster Recovery](Manual-Test-M18-Cloud-Disaster-Recovery) — isolated owner-run pCloud procedure
-- [Accessibility Audit — WCAG 2.2 AA (July 2026)](Accessibility-Audit-2026-07) — baseline, severity ranking, accepted exceptions (#398)
-- [Manual Test — VoiceOver](Manual-Test-A11y-VoiceOver) — the screen-reader half the axe gates cannot cover
-- [Overlook Library Format v1](Library-Format-v1) — the on-disk format: layout, key hierarchy, envelope, recovery file, SQLCipher parameters
-- [Spike — Multi-Platform Port](Spike-Multi-Platform-Port) — iOS/iPadOS/tvOS/visionOS/Android/Windows feasibility; findings only, no decision
-
-## Maintenance Convention
-
-- Detailed process/SOP/planning docs live **here**; repo files stay compact pointers.
-- Wiki updates happen **as part of** issue/PR work — a change that alters
-  workflow, testing strategy, or architecture updates the wiki page in the same
-  unit of work, not after the fact.
-- ADRs are appended, never rewritten; superseding decisions get a new ADR that
-  links back.
+See [ENG-0003](https://github.com/qwts/playbook-software-engineering/blob/master/docs/decisions/ENG-0003-repo-is-documentation-source-of-truth.md) for the reasoning.

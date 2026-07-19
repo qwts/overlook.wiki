@@ -1,25 +1,14 @@
 # Repo Documentation Pointer Map
 
-This page maps repository markdown documentation to its canonical home, so
-nothing is duplicated. Repo paths are retained as pointer stubs so existing
-issue, PR, and comment links continue to work.
+> **This page has moved to the repository.**
+>
+> **→ [`docs/Repo-Documentation-Pointer-Map.md`](https://github.com/qwts/photos/blob/main/docs/Repo-Documentation-Pointer-Map.md)**
 
-| Repository path                        | Canonical home                                          |
-| -------------------------------------- | -------------------------------------------------------- |
-| `README.md`                             | Canonical in the repository (quickstart + script table)  |
-| `CONTRIBUTING.md`                       | Pointer stub → [Contributing](Contributing)               |
-| `AGENTS.md`                             | Shared agent-context file (repo-canonical); long-form workflow → [Contributing](Contributing) |
-| `CLAUDE.md`                             | Claude Code orientation pointing into `AGENTS.md` (repo-canonical)  |
-| `.github/copilot-instructions.md`       | Copilot review orientation pointing into `AGENTS.md` (repo-canonical) |
-| `.claude/commands/check.md`             | `/check` command wrapping the local gate run (repo-canonical)        |
-| ADRs                                    | Wiki-only: [Architecture Decision Records](Architecture-Decision-Records) (no repo copies) |
-| User-story / milestone planning         | Wiki-only: [User Stories](User-Stories)                    |
-| Testing strategy                        | Wiki-only: [Testing Strategy](Testing-Strategy)            |
+The GitHub wiki is retired. Documentation now lives in the `photos` repository
+under `docs/`, where it is versioned with the code it describes, reviewed in the
+same pull request, and findable by GitHub code search.
 
-## Rules
+This stub exists only so links from older issues, pull requests, and comments
+keep resolving. **Do not edit or add content here** — edit the file above.
 
-- New process/SOP/planning docs go **in the wiki** and get a row here only if a
-  repo stub exists or is needed for discoverability.
-- Update the wiki page behind a stub, never the stub itself.
-- When adding a repo pointer stub, keep it compact: title, one-line description,
-  link, and "update the wiki page, not this stub."
+See [ENG-0003](https://github.com/qwts/playbook-software-engineering/blob/master/docs/decisions/ENG-0003-repo-is-documentation-source-of-truth.md) for the reasoning.

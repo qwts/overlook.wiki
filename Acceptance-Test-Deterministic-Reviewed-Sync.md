@@ -1,33 +1,14 @@
 # Acceptance Test: Deterministic Reviewed Sync
 
-Issues: [#334](https://github.com/qwts/photos/issues/334) and
-[Image Trail #587](https://github.com/qwts/image-trail/issues/587)
+> **This page has moved to the repository.**
+>
+> **→ [`docs/acceptance/Acceptance-Test-Deterministic-Reviewed-Sync.md`](https://github.com/qwts/photos/blob/main/docs/acceptance/Acceptance-Test-Deterministic-Reviewed-Sync.md)**
 
-## Automated evidence
+The GitHub wiki is retired. Documentation now lives in the `photos` repository
+under `docs/`, where it is versioned with the code it describes, reviewed in the
+same pull request, and findable by GitHub code search.
 
-1. Feed the same Image Trail and Overlook record pair through the resolver in
-   different delivery orders. Field winners and merged revision vectors are
-   identical.
-2. Give two different values concurrent field vectors. The item remains a
-   conflict until every field has Keep Image Trail, Keep Overlook, or Keep both.
-3. Apply Keep both. The applier receives distinct primary and secondary
-   outcomes; a single-winner decision receives no secondary outcome.
-4. Replay the same pairing/message identity. Durable item count and audit
-   outcome do not inflate. Change its payload and verify the replay fails.
-5. Pause after review, close the database, reopen it, and verify the session is
-   still paused. Resume, apply, reopen again, and verify apply is idempotent.
-6. Receive a newer tombstone. Verify apply is blocked until explicit review.
-   Keep leaves the target intact and records skipped; Apply is passed explicitly
-   to the injected translation seam.
-7. Disconnect and attempt another receipt. Verify it fails closed and neither
-   library is deleted.
-8. Advance revision checkpoints and verify they only move forward.
+This stub exists only so links from older issues, pull requests, and comments
+keep resolving. **Do not edit or add content here** — edit the file above.
 
-## Required gates
-
-- `npm run ci`
-- focused Sync resolver, repository, protocol, replay, restart, and migration
-  suites
-
-No renderer behavior changes in this issue. Storybook and E2E visible workflow
-coverage belongs to #336 and Image Trail #589.
+See [ENG-0003](https://github.com/qwts/playbook-software-engineering/blob/master/docs/decisions/ENG-0003-repo-is-documentation-source-of-truth.md) for the reasoning.

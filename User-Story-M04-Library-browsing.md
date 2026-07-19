@@ -1,24 +1,14 @@
 # M04: Library browsing
 
-**Epic:** [#39](https://github.com/qwts/photos/issues/39) · **Lane:** Join A+B
+> **This page has moved to the repository.**
+>
+> **→ [`docs/stories/User-Story-M04-Library-browsing.md`](https://github.com/qwts/photos/blob/main/docs/stories/User-Story-M04-Library-browsing.md)**
 
-The join point of Lanes A and B: browse a large encrypted library in the shell chrome the design specifies — `TitleBar` → `Toolbar` (48px) → `Sidebar` (216px) + content → `StatusBar` (26px). Zoomable virtualized grid (96–320px square tiles, 4px gaps, **200K-photo target**), 52px-row list view, multi-select with the floating action pill, text search + filter chips, and the backup-button/status-bar states driven by the pendingCount ledger contract (real engine arrives in M08).
+The GitHub wiki is retired. Documentation now lives in the `photos` repository
+under `docs/`, where it is versioned with the code it describes, reviewed in the
+same pull request, and findable by GitHub code search.
 
-## Issues
+This stub exists only so links from older issues, pull requests, and comments
+keep resolving. **Do not edit or add content here** — edit the file above.
 
-| # | Title | Blocked by |
-| --- | --- | --- |
-| [#73](https://github.com/qwts/photos/issues/73) | App state store + screen composition shell | #57, #71 |
-| [#74](https://github.com/qwts/photos/issues/74) | Virtualized grid engine for the 200K target | #73 |
-| [#75](https://github.com/qwts/photos/issues/75) | Thumbnail delivery: decrypting protocol handler + renderer cache | #70 |
-| [#76](https://github.com/qwts/photos/issues/76) | Grid view: PhotoTile wiring + zoom slider | #74, #75, #64 |
-| [#77](https://github.com/qwts/photos/issues/77) | List view + grid/list toggle | #76 |
-| [#78](https://github.com/qwts/photos/issues/78) | Selection model: multi-select, keyboard, floating action pill | #76 |
-| [#79](https://github.com/qwts/photos/issues/79) | Toolbar: wordmark, search, filter chips, view/zoom, backup button states | #73, #60 |
-| [#80](https://github.com/qwts/photos/issues/80) | Sidebar: sources, albums list, backup status card | #73 |
-| [#81](https://github.com/qwts/photos/issues/81) | StatusBar: library stats, sync state, AES-256 indicator | #73 |
-| [#82](https://github.com/qwts/photos/issues/82) | E2E browse flows + adopt the acceptance-coverage-map ledger | #76, #77, #78, #79, #80, #81 |
-
-## Definition of done
-
-See the epic issue [#39](https://github.com/qwts/photos/issues/39) — the epic body is canonical; this page is the planning index entry.
+See [ENG-0003](https://github.com/qwts/playbook-software-engineering/blob/master/docs/decisions/ENG-0003-repo-is-documentation-source-of-truth.md) for the reasoning.

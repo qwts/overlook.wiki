@@ -1,43 +1,14 @@
 # Cloud Provider Contract Matrix
 
-Canonical status for provider-neutral backup and disaster recovery. An adapter
-is not restore-ready merely because account connection or object upload works.
+> **This page has moved to the repository.**
+>
+> **→ [`docs/Provider-Contract-Matrix.md`](https://github.com/qwts/photos/blob/main/docs/Provider-Contract-Matrix.md)**
 
-| Provider     | Object contract                                              | Complete fresh-profile restore | Live owner run                       | Status            |
-| ------------ | ------------------------------------------------------------ | ------------------------------ | ------------------------------------ | ----------------- |
-| Local mock   | CI                                                           | CI + Electron E2E              | Not applicable                       | Passed            |
-| pCloud       | Scripted unit + shared contract                              | Shared contract                | Passed 2026-07-14 (`api.pcloud.com`) | Passed            |
-| Google Drive | Scripted unit + shared contract in PR #344                   | Shared contract in PR #344     | Pending owner OAuth client/account   | Live gate pending |
-| iCloud Drive | Planned in [#278](https://github.com/qwts/photos/issues/278) | Required before release        | Required on macOS                    | Not implemented   |
+The GitHub wiki is retired. Documentation now lives in the `photos` repository
+under `docs/`, where it is versioned with the code it describes, reviewed in the
+same pull request, and findable by GitHub code search.
 
-## Required restore contract
+This stub exists only so links from older issues, pull requests, and comments
+keep resolving. **Do not edit or add content here** — edit the file above.
 
-Every provider must run the same `exerciseRestoreProviderContract` and
-`exerciseDisasterRecoveryContract` suites. Together they prove:
-
-- unscoped library discovery and safe library scoping;
-- recovery-bootstrap, manifest, and encrypted-blob round trips with exact
-  byte/checksum verification;
-- a complete encrypted backup containing metadata, favorite state, album
-  order, and membership;
-- reconstruction into a fresh local directory with exact catalog state,
-  decryptable originals, and regenerated encrypted thumbnails; and
-- deletion of every remote object created by the isolated test.
-
-The mock suite runs in normal CI. Live credentials never enter CI; provider
-owner runs follow
-[Manual Test — M18 Cloud Disaster Recovery](Manual-Test-M18-Cloud-Disaster-Recovery).
-
-## Discovery invariant
-
-`listLibraries()` advertises only provider homes containing
-`recovery/bootstrap.ovrb`. A blob-only upload still in progress and an empty
-test folder are not corrupt libraries and must remain hidden. Once the backup
-publishes its verified bootstrap and manifest, it becomes discoverable. A
-completed home opened with a different recovery master remains visible as
-**Wrong key**.
-
-Remote integrity after a successful upload is tracked separately by
-[#302](https://github.com/qwts/photos/issues/302): missing or corrupted
-previously-synced objects must be repaired when a local copy exists, otherwise
-surfaced as unrecoverable rather than left green.
+See [ENG-0003](https://github.com/qwts/playbook-software-engineering/blob/master/docs/decisions/ENG-0003-repo-is-documentation-source-of-truth.md) for the reasoning.
